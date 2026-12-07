@@ -7,11 +7,13 @@
         Leveraging Excel, SQL, Python, Power BI, and workflow automation to help organization understand their business through data. I also solve business problems by what is happening, why it is happening and what to do next.
       </p>
       <p>
-        <a href="https://www.linkedin.com/in/nchedochukwu-anastasia-okpaliko-658750289">
-          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+          <p>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+          <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" title="LinkedIn" width="36" height="36" />
         </a>
-        <a href="mailto:nchedochukwu.anastaia22@gmail.com">
-          <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+        &nbsp;&nbsp;
+        <a href="mailto:YOUR-EMAIL@example.com">
+          <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" title="Email Me" width="36" height="36" />
         </a>
       </p>
     </td>
