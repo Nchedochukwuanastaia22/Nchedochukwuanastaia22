@@ -24,7 +24,7 @@
 
 <hr />
 
-<h3>🛠️ Technical Toolkit</h3>
+<h3> Technical Toolkit</h3>
 
 <p align="left">
   <img src="https://img.icons8.com/color/48/sql.png" alt="SQL" title="SQL (SSMS)" width="42" height="42" />
