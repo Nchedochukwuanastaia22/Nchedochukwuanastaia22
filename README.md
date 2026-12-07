@@ -25,10 +25,9 @@
 
 ###  Technical Toolkit
 
-### 🛠️ Technical Toolkit
 
 <p align="left">
-  <img src="https://img.icons8.com/color/48/microsoft-sql-server.png" alt="SQL Server (SSMS)" title="SQL Server (SSMS)" width="42" height="42" />
+  <img src="https://img.icons8.com/color/48/sql.png" alt="SQL Server (SSMS)" title="SQL Server (SSMS)" width="42" height="42" />
   &nbsp;&nbsp;
   <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" title="Power BI" width="42" height="42" />
   &nbsp;&nbsp;
