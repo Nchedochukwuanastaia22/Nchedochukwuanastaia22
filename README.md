@@ -1,9 +1,22 @@
-<!-- TOP NAVIGATION BAR -->
+<!-- TOP NAVIGATION BAR (BUTTON PLACEHOLDERS) -->
 <p align="right">
-  <a href="#projects"><strong>Projects</strong></a> &nbsp;|&nbsp;
-  <a href="#about-me"><strong>About Me</strong></a> &nbsp;|&nbsp;
-  <a href="./Nchedochukwu_Onyeiwu_CV.pdf"><strong>CV / Resume</strong></a> &nbsp;|&nbsp;
-  <a href="#contact"><strong>Contact Me</strong></a> &nbsp;|&nbsp;
+  <a href="#projects">
+    <img src="https://img.shields.io/badge/Projects-1F2937?style=for-the-badge" alt="Projects" />
+  </a>
+  &nbsp;
+  <a href="#about-me">
+    <img src="https://img.shields.io/badge/About_Me-1F2937?style=for-the-badge" alt="About Me" />
+  </a>
+  &nbsp;
+  <a href="./CV.pdf">
+    <img src="https://img.shields.io/badge/CV_%2F_Resume-2563EB?style=for-the-badge" alt="CV / Resume" />
+  </a>
+  &nbsp;
+  <a href="#contact">
+    <img src="https://img.shields.io/badge/Contact_Me-1F2937?style=for-the-badge" alt="Contact Me" />
+  </a>
+  &nbsp;
+  </a>
 </p>
 
 <hr />
