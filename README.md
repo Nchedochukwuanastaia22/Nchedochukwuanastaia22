@@ -68,7 +68,9 @@
 <!-- ABOUT ME SECTION -->
 <h3 id="about-me">👤 About Me</h3>
 <p>
-  I am a Data Analyst and Business Intelligence Specialist focused on solving real-world operational and revenue challenges. With hands-on experience across SQL Server (SSMS), Power BI, Python, Excel, and workflow automation (n8n and Zapier), I build automated data pipelines, revenue assurance checks, and executive dashboards that translate raw numbers into clear business actions.
+  I'm a data analyst and a business intelligence specialist with a First-Class B.Sc. in Business Administration and a background as a Sales Analyst/Business Administration Executive. I understand both the numbers and the business behind them.
+Businesses don't struggle from a lack of data. They struggle to know what it is telling them. I step in where numbers pile up but answers don't: sales that plateau, customers who quietly leave, reports that take days to build, and decisions made on gut feeling and others.
+I find the root cause, present it clearly, and recommend what to do next. I teach aspiring analysts to do the same. I'm now adding AI automation (n8n, Zapier, Python) so reports and insights reach decision makers automatically.
 </p>
 
 <hr />
