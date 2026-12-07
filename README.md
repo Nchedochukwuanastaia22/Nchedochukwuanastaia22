@@ -1,21 +1,23 @@
-<!-- TOP NAVIGATION BAR (BUTTON PLACEHOLDERS) -->
+<!-- TOP NAVIGATION BAR (FIXED BUTTON PLACEHOLDERS) -->
 <p align="right">
   <a href="#projects">
-    <img src="https://img.shields.io/badge/Projects-1F2937?style=for-the-badge" alt="Projects" />
+    <img src="https://img.shields.io/badge/-Projects-1F2937?style=for-the-badge" alt="Projects" />
   </a>
   &nbsp;
   <a href="#about-me">
-    <img src="https://img.shields.io/badge/About_Me-1F2937?style=for-the-badge" alt="About Me" />
+    <img src="https://img.shields.io/badge/-About%20Me-1F2937?style=for-the-badge" alt="About Me" />
   </a>
   &nbsp;
   <a href="./CV.pdf">
-    <img src="https://img.shields.io/badge/CV_%2F_Resume-2563EB?style=for-the-badge" alt="CV / Resume" />
+    <img src="https://img.shields.io/badge/-CV%20%2F%20Resume-2563EB?style=for-the-badge" alt="CV / Resume" />
   </a>
   &nbsp;
   <a href="#contact">
-    <img src="https://img.shields.io/badge/Contact_Me-1F2937?style=for-the-badge" alt="Contact Me" />
+    <img src="https://img.shields.io/badge/-Contact%20Me-1F2937?style=for-the-badge" alt="Contact Me" />
   </a>
   &nbsp;
+  <a href="https://github.com/Nchedochukwuanastaia22">
+    <img src="https://img.shields.io/badge/-GitHub-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
