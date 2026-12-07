@@ -1,3 +1,15 @@
+<!-- TOP NAVIGATION BAR -->
+<p align="right">
+  <a href="#projects"><strong>Projects</strong></a> &nbsp;|&nbsp;
+  <a href="#about-me"><strong>About Me</strong></a> &nbsp;|&nbsp;
+  <a href="./Nchedochukwu_Onyeiwu_CV.pdf"><strong>CV / Resume</strong></a> &nbsp;|&nbsp;
+  <a href="#contact"><strong>Contact Me</strong></a> &nbsp;|&nbsp;
+  <a href="https://github.com/Nchedochukwuanastaia22"><strong>GitHub</strong></a>
+</p>
+
+<hr />
+
+<!-- HEADER & PHOTO -->
 <table border="0" width="100%">
   <tr>
     <td width="72%" valign="middle">
@@ -7,11 +19,11 @@
         Leveraging Excel, SQL, Python, Power BI, and workflow automation to help organizations understand their business through data. I also solve business problems by identifying what is happening, why it is happening, and what to do next.
       </p>
       <p>
-        <a href="https://www.linkedin.com/in/nchedochukwu-anastasia-okpaliko-658750289">
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
           <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" title="LinkedIn" width="36" height="36" />
         </a>
         &nbsp;&nbsp;
-        <a href="mailto:nchedochukwu.anastaia22@gmail.com">
+        <a href="mailto:YOUR-EMAIL@example.com">
           <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" title="Email Me" width="36" height="36" />
         </a>
       </p>
@@ -24,6 +36,7 @@
 
 <hr />
 
+<!-- TECHNICAL TOOLKIT -->
 <h3> Technical Toolkit</h3>
 
 <p align="left">
@@ -41,3 +54,32 @@
 </p>
 
 <hr />
+
+<!-- ABOUT ME SECTION -->
+<h3 id="about-me">👤 About Me</h3>
+<p>
+  I am a Data Analyst and Business Intelligence Specialist focused on solving real-world operational and revenue challenges. With hands-on experience across SQL Server (SSMS), Power BI, Python, Excel, and workflow automation (n8n and Zapier), I build automated data pipelines, revenue assurance checks, and executive dashboards that translate raw numbers into clear business actions.
+</p>
+
+<hr />
+
+<!-- PROJECTS SECTION (PLACEHOLDER READY FOR STEP 3) -->
+<h3 id="projects"> Key Projects</h3>
+<p><em>Featured data analytics and automation project cards coming next...</em></p>
+
+<hr />
+
+<!-- CONTACT ME SECTION -->
+<h3 id="contact"> Contact Me</h3>
+<p>
+  Interested in collaborating on data analytics, BI dashboards, or workflow automation? Reach out directly:
+</p>
+<p>
+  <a href="https://www.linkedin.com/in/nchedochukwu-anastasia-okpaliko-658750289">
+    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28" /> Connect on LinkedIn
+  </a>
+  <br /><br />
+  <a href="mailto:nchedochukwu.anastaia22@gmail.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="28" height="28" /> Send an Email
+  </a>
+</p>
