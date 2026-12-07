@@ -1,7 +1,7 @@
 <table border="0" width="100%">
   <tr>
     <td width="72%" valign="middle">
-      <h1>ONYEIWU NCHEDOCHUKWU ANASTASIA</h1>
+      <h1>ONYEIWU, NCHEDOCHUKWU ANASTASIA</h1>
       <h3>Data Analyst & Business Intelligence Specialist</h3>
       <p>
         Leveraging Excel, SQL, Python, Power BI, and workflow automation to help organization understand their business through data. I also solve business problems by what is happening, why it is happening and what to do next.
@@ -25,14 +25,20 @@
 
 ###  Technical Toolkit
 
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server_(SSMS)-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Power_Query_&_DAX-107C41?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query & DAX" />
-  <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
-  <img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+### 🛠️ Technical Toolkit
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/microsoft-sql-server.png" alt="SQL Server (SSMS)" title="SQL Server (SSMS)" width="42" height="42" />
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" title="Power BI" width="42" height="42" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="42" height="42" />
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" alt="Microsoft Excel" title="Microsoft Excel" width="42" height="42" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" width="40" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/zapier/FF4A00" alt="Zapier" title="Zapier" width="40" height="40" />
 </p>
 
 ---
