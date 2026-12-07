@@ -4,7 +4,6 @@
   <a href="#about-me"><strong>About Me</strong></a> &nbsp;|&nbsp;
   <a href="./Nchedochukwu_Onyeiwu_CV.pdf"><strong>CV / Resume</strong></a> &nbsp;|&nbsp;
   <a href="#contact"><strong>Contact Me</strong></a> &nbsp;|&nbsp;
-  <a href="https://github.com/Nchedochukwuanastaia22"><strong>GitHub</strong></a>
 </p>
 
 <hr />
