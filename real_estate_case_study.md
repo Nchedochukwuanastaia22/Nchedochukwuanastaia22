@@ -56,7 +56,7 @@ Slicers (*buyer type, market trend, neighborhood, property type, furnished statu
 <p align="center">
   <img src="./sales_vs_rental.png" alt="Sales vs Rental Performance" width="48%" />
   &nbsp;
-  <img src="./location_intel.png" alt="Location and Investment Intelligence" width="48%" />
+  <img src="./Screenshot 2026-12-07 110146.png" alt="Location and Investment Intelligence" width="48%" />
   <br />
   <em>Pages 2 &amp; 3: Sales vs. Rental Performance and Location &amp; Investment Intelligence.</em>
 </p>
