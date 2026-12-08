@@ -54,7 +54,7 @@ Slicers (*buyer type, market trend, neighborhood, property type, furnished statu
 * **Costs are heavy:** About 60% of the $51.31bn is property tax, and Commercial assets are the costliest to hold.
 
 <p align="center">
-  <img src="./sales_vs_rental.png" alt="Sales vs Rental Performance" width="48%" />
+  <img src="./Screenshot 2026-12-07 110219.png" alt="Sales vs Rental Performance" width="48%" />
   &nbsp;
   <img src="./Screenshot 2026-12-07 110146.png" alt="Location and Investment Intelligence" width="48%" />
   <br />
