@@ -96,30 +96,10 @@ I find the root cause, present it clearly, and recommend what to do next. I teac
   </a>
 </p>
 <!-- PROJECTS SECTION -->
-<h2 id="projects"> Key Projects</h2>
+<h2 id="projects">📌 Key Projects</h2>
 
 <table border="1" cellpadding="14" cellspacing="0" width="100%">
   <tr>
-    <!-- LEFT CARD SLOT (READY FOR YOUR NEXT PROJECT) -->
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="./exec_overview.png" alt="Second Project Preview" width="100%" />
-      </p>
-      <h3>Second Project Title Here</h3>
-      <p>
-        <code>SQL</code> &nbsp; <code>Python</code> &nbsp; <code>Power BI</code>
-      </p>
-      <p>
-        Short 1–2 sentence summary of the business problem solved and the measurable impact.
-      </p>
-      <p>
-        <a href="#projects">
-          <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
-        </a>
-      </p>
-    </td>
-
-    <!-- RIGHT CARD: REAL ESTATE PORTFOLIO PERFORMANCE DASHBOARD -->
     <td width="50%" valign="top">
       <p align="center">
         <img src="./exec_overview.png" alt="Real Estate Portfolio Performance Dashboard" width="100%" />
@@ -137,7 +117,41 @@ I find the root cause, present it clearly, and recommend what to do next. I teac
         </a>
       </p>
     </td>
+
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="./exec_overview.png" alt="Second Project Preview" width="100%" />
+      </p>
+      <h3>Second Project Title Here</h3>
+      <p>
+        <code>SQL</code> &nbsp; <code>Python</code> &nbsp; <code>Power BI</code>
+      </p>
+      <p>
+        Short 1–2 sentence summary of the business problem solved and the measurable impact.
+      </p>
+      <p>
+        <a href="#projects">
+          <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
+        </a>
+      </p>
+    </td>
   </tr>
 </table>
 
+<hr />
+
+<!-- CONTACT ME SECTION -->
+<h2 id="contact">📬 Contact Me</h2>
+<p>
+  Interested in collaborating on data analytics, BI dashboards, or workflow automation? Reach out directly:
+</p>
+<p>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28" /> Connect on LinkedIn
+  </a>
+  <br /><br />
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="28" height="28" /> Send an Email
+  </a>
+</p>
 
