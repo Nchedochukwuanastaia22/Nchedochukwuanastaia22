@@ -72,7 +72,7 @@ The conversation shifted from *"how much did we make?"* to *"what do we do next?
 *You can't grow what you can't see, and for the first time, the whole business could see it.*
 
 <p align="center">
-  <img src="./operational_risk.png" alt="Operational Performance and Risk" width="85%" />
+  <img src="./Screenshot 2026-12-07 105720.png" alt="Operational Performance and Risk" width="85%" />
   <br />
   <em>Page 4: Operational Performance &amp; Risk — Highlighting vacancy, discounting, and holding costs.</em>
 </p>
