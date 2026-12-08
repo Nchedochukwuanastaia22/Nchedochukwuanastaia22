@@ -94,7 +94,7 @@
         Turning a 1,200-property portfolio into clear decisions on pricing, leasing, and investment across $926.58bn in net revenue.
       </p>
       <p>
-        <a href="./real-estate-case-study.md">
+        <a href="./real_estate_case_study.md">
           <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
         </a>
       </p>
