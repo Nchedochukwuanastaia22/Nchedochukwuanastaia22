@@ -81,44 +81,44 @@
 <h2 id="projects"> Key Projects</h2>
 
 <table border="1" cellpadding="14" cellspacing="0" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="./Screenshot 2026-12-07 110252.png" alt="Real Estate Portfolio Performance Dashboard" width="100%" />
-      </p>
-      <h3>Real Estate Portfolio Performance Dashboard</h3>
-      <p>
-        <code>Power BI</code> &nbsp; <code>DAX</code> &nbsp; <code>Power Query</code> &nbsp; <code>Business Intelligence</code>
-      </p>
-      <p>
-        Turning a 1,200-property portfolio into clear decisions on pricing, leasing, and investment across $926.58bn in net revenue.
-      </p>
-      <p>
-        <a href="./real_estate_case_study.md">
-          <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
-        </a>
-      </p>
-    </td>
-
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="./Screenshot 2026-12-07 110252.png" alt="Second Project Preview" width="100%" />
-      </p>
-      <h3>Second Project Title Here</h3>
-      <p>
-        <code>SQL</code> &nbsp; <code>Python</code> &nbsp; <code>Power BI</code>
-      </p>
-      <p>
-        Short 1–2 sentence summary of the business problem solved and the measurable impact.
-      </p>
-      <p>
-        <a href="#projects">
-          <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<p align="center">
+<img src="./Screenshot%202026-12-07%20110252.png" alt="Real Estate Portfolio Performance Dashboard" width="100%" />
+</p>
+<h3>Real Estate Portfolio Performance Dashboard</h3>
+<p>
+<code>Power BI</code> &nbsp; <code>DAX</code> &nbsp; <code>Power Query</code> &nbsp; <code>Business Intelligence</code>
+</p>
+<p>
+Turning a 1,200-property portfolio into clear decisions on pricing, leasing, and investment across $926.58bn in net revenue.
+</p>
+<p>
+<a href="https://github.com/Nchedochukwuanastaia22/Nchedochukwuanastaia22/blob/main/real_estate_case_study.md">
+<img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
+</a>
+</p>
+</td>
+<td width="50%" valign="top">
+<p align="center">
+<img src="./Screenshot%202026-12-07%20110252.png" alt="Second Project Preview" width="100%" />
+</p>
+<h3>Second Project Title Here</h3>
+<p>
+<code>SQL</code> &nbsp; <code>Python</code> &nbsp; <code>Power BI</code>
+</p>
+<p>
+Short 1–2 sentence summary of the business problem solved and the measurable impact.
+</p>
+<p>
+<a href="#projects">
+<img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
+</a>
+</p>
+</td>
+</tr>
 </table>
+
 
 <hr />
 
