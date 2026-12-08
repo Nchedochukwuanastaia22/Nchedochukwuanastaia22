@@ -102,7 +102,7 @@
 
     <td width="50%" valign="top">
       <p align="center">
-        <img src="./exec_overview.png" alt="Second Project Preview" width="100%" />
+        <img src="./Screenshot 2026-12-07 110252.png" alt="Second Project Preview" width="100%" />
       </p>
       <h3>Second Project Title Here</h3>
       <p>
