@@ -84,7 +84,7 @@
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <img src="./exec_overview.png" alt="Real Estate Portfolio Performance Dashboard" width="100%" />
+        <img src="./Screenshot 2026-12-07 110252.png" alt="Real Estate Portfolio Performance Dashboard" width="100%" />
       </p>
       <h3>Real Estate Portfolio Performance Dashboard</h3>
       <p>
