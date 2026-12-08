@@ -30,7 +30,7 @@ I built a four-page interactive Power BI dashboard in which each page answers on
 Slicers (*buyer type, market trend, neighborhood, property type, furnished status*) let management filter any view. Hover tooltips break each neighborhood or distance band down by property type.
 
 <p align="center">
-  <img src="./exec_overview.png" alt="Executive Overview - Power BI Dashboard" width="90%" />
+  <img src="./Screenshot 2026-12-07 110252.png" alt="Executive Overview - Power BI Dashboard" width="90%" />
   <br />
   <em>Page 1: Executive Overview — Revenue, ROI, vacancy, and pricing gap at a glance.</em>
 </p>
