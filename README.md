@@ -1,4 +1,4 @@
-<!-- TOP NAVIGATION BAR (FIXED BUTTON PLACEHOLDERS) -->
+<!-- TOP NAVIGATION BAR -->
 <p align="right">
   <a href="#projects">
     <img src="https://img.shields.io/badge/-Projects-1F2937?style=for-the-badge" alt="Projects" />
@@ -9,11 +9,15 @@
   </a>
   &nbsp;
   <a href="./CV.pdf">
-    <img src="https://img.shields.io/badge/-CV%20%2F%20Resume-2563EB?style=for-the-badge" alt="CV" />
+    <img src="https://img.shields.io/badge/-CV%20%2F%20Resume-2563EB?style=for-the-badge" alt="CV / Resume" />
   </a>
   &nbsp;
   <a href="#contact">
     <img src="https://img.shields.io/badge/-Contact%20Me-1F2937?style=for-the-badge" alt="Contact Me" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Nchedochukwuanastaia22">
+    <img src="https://img.shields.io/badge/-GitHub-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -29,11 +33,11 @@
         Leveraging Excel, SQL, Python, Power BI, and workflow automation to help organizations understand their business through data. I also solve business problems by identifying what is happening, why it is happening, and what to do next.
       </p>
       <p>
-        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+        <a href="https://www.linkedin.com/in/nchedochukwu-anastasia-okpaliko-658750289">
           <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" title="LinkedIn" width="36" height="36" />
         </a>
         &nbsp;&nbsp;
-        <a href="mailto:YOUR-EMAIL@example.com">
+        <a href="mailto:nchedochukwu.anastaia22@gmail.com">
           <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" title="Email Me" width="36" height="36" />
         </a>
       </p>
@@ -47,12 +51,12 @@
 <hr />
 
 <!-- TECHNICAL TOOLKIT -->
-<h3> Technical Toolkit</h3>
+<h2 id="toolkit"> Technical Toolkit</h2>
 
 <p align="left">
   <img src="https://img.icons8.com/color/48/sql.png" alt="SQL" title="SQL (SSMS)" width="42" height="42" />
   &nbsp;&nbsp;
-  <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" title="Power BI" width="42" height="42" />
+  <img src="https://img.icons8.com/color/48/power-bi-2021.png" alt="Power BI" title="Power BI" width="42" height="42" />
   &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="42" height="42" />
   &nbsp;&nbsp;
@@ -66,17 +70,15 @@
 <hr />
 
 <!-- ABOUT ME SECTION -->
-<h3 id="about-me"> About Me</h3>
+<h2 id="about-me"> About Me</h2>
 <p>
-  I'm a data analyst and a business intelligence specialist with a First-Class B.Sc. in Business Administration and a background as a Sales Analyst/Business Administration Executive. I understand both the numbers and the business behind them.
-Businesses don't struggle from a lack of data. They struggle to know what it is telling them. I step in where numbers pile up but answers don't: sales that plateau, customers who quietly leave, reports that take days to build, and decisions made on gut feeling and others.
-I find the root cause, present it clearly, and recommend what to do next. I teach aspiring analysts to do the same. I'm now adding AI automation (n8n, Zapier, Python) so reports and insights reach decision makers automatically.
+  I am a Data Analyst and Business Intelligence Specialist focused on helping business find what's really driving their problem, and turn the answer into decisions that lift revenue and cut losses.. With hands-on experience across SQL Server (SSMS), Power BI, Python, Excel, and workflow automation (n8n, Zapier and Python), I translate raw numbers into clear business actions.
 </p>
 
 <hr />
 
 <!-- PROJECTS SECTION -->
-<h2 id="projects">📌 Key Projects</h2>
+<h2 id="projects"> Key Projects</h2>
 
 <table border="1" cellpadding="14" cellspacing="0" width="100%">
   <tr>
@@ -121,31 +123,16 @@ I find the root cause, present it clearly, and recommend what to do next. I teac
 <hr />
 
 <!-- CONTACT ME SECTION -->
-<h2 id="contact">📬 Contact Me</h2>
+<h2 id="contact"> Contact Me</h2>
 <p>
   Interested in collaborating on data analytics, BI dashboards, or workflow automation? Reach out directly:
 </p>
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/nchedochukwu-anastasia-okpaliko-658750289">
     <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28" /> Connect on LinkedIn
   </a>
   <br /><br />
-  <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="28" height="28" /> Send an Email
-  </a>
-</p>
-
-<!-- CONTACT ME SECTION -->
-<h2 id="contact">📬 Contact Me</h2>
-<p>
-  Interested in collaborating on data analytics, BI dashboards, or workflow automation? Reach out directly:
-</p>
-<p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28" /> Connect on LinkedIn
-  </a>
-  <br /><br />
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:nchedochukwu.anastaia22@gmail.com">
     <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="28" height="28" /> Send an Email
   </a>
 </p>
