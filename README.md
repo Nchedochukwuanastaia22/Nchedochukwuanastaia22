@@ -96,128 +96,48 @@ I find the root cause, present it clearly, and recommend what to do next. I teac
   </a>
 </p>
 <!-- PROJECTS SECTION -->
-<h2 id="projects">📌 Key Projects</h2>
+<h2 id="projects"> Key Projects</h2>
 
-<h3>Real Estate Portfolio Performance Dashboard</h3>
-<p>
-  <strong>Tools:</strong> Power BI &nbsp;|&nbsp; Data Modeling &amp; DAX &nbsp;|&nbsp; Interactive Slicers &amp; Tooltips
-</p>
-
-<h4>1. Problem Statement</h4>
-<p>
-  The business owns 1,200 properties, some were sold while some were rented out. Money is coming in, and revenue is up. But when asked a simple question, <em>"Which of these properties are actually driving this money?"</em>, nobody can give a clear answer.
-</p>
-<p>
-  Behind the growth, three problems were hiding in plain sight:
-</p>
-<ul>
-  <li>Nearly half the properties were empty: <strong>571 of 1,200</strong> earned nothing.</li>
-  <li>Properties kept selling for less than the listing price: the business was giving up about <strong>$87.9bn</strong>, roughly <strong>8.5%</strong> of what it listed.</li>
-  <li>Running costs kept climbing: taxes and maintenance reached <strong>$51.31bn</strong>, up <strong>9.8%</strong> in a year.</li>
-</ul>
-<p>
-  Without a clear picture, management was deciding on pricing, renting, and where to invest largely on instinct. Every empty property, every unnecessary discount, and every rising bill quietly reduced profit. The business needed one clear answer: <em>where is money being made, where is it being lost, and what should we do next?</em>
-</p>
-
-<h4>2. What I Built</h4>
-<p>
-  I built a four-page interactive Power BI dashboard in which each page answers one management question:
-</p>
-<ul>
-  <li><strong>Executive Overview:</strong> How is the business performing?</li>
-  <li><strong>Sales vs Rental Performance:</strong> Which route earns more, and how fast do properties move?</li>
-  <li><strong>Location &amp; Investment Intelligence:</strong> Which neighborhoods and property features drive value?</li>
-  <li><strong>Operational Performance &amp; Risk:</strong> Where is the business losing money?</li>
-</ul>
-<p>
-  Slicers (<em>buyer type, market trend, neighborhood, property type, furnished status</em>) let management filter any view. Hover tooltips break each neighborhood or distance band down by property type.
-</p>
-<p align="center">
-  <img src="./exec_overview.png" alt="Executive Overview - Power BI Dashboard" width="90%" />
-  <br />
-  <em>Page 1: Executive Overview — High-level revenue, ROI, vacancy, and pricing gap visibility.</em>
-</p>
-
-<h4>3. What the Data Showed</h4>
-<table border="1" cellpadding="8" cellspacing="0" width="100%">
-  <thead>
-    <tr>
-      <th align="left">Area</th>
-      <th align="left">Result</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Net revenue</strong></td>
-      <td>$926.58bn (+10.6%), 11.39% average ROI</td>
-    </tr>
-    <tr>
-      <td><strong>Holding costs</strong></td>
-      <td>$51.31bn (+9.8%); Commercial $57.2M per property</td>
-    </tr>
-    <tr>
-      <td><strong>Top asset class</strong></td>
-      <td>Commercial, $269bn (29% of net revenue)</td>
-    </tr>
-    <tr>
-      <td><strong>Top neighborhoods</strong></td>
-      <td>Ikoyi $134bn, Victoria Island $113bn, Lekki $105bn</td>
-    </tr>
-    <tr>
-      <td><strong>Pricing gap</strong></td>
-      <td>$87.9bn, or 8.5% below listing value</td>
-    </tr>
-    <tr>
-      <td><strong>Vacancy</strong></td>
-      <td>47.6% (571 properties); Apartments worst at 52.5%</td>
-    </tr>
-  </tbody>
-</table>
-
-<br />
-
-<table border="0" width="100%">
+<table border="1" cellpadding="14" cellspacing="0" width="100%">
   <tr>
-    <td width="52%" valign="top">
-      <p><strong>Key Analytical Takeaways:</strong></p>
-      <ul>
-        <li><strong>Rentals are underused:</strong> They matched sales in volume but earned under 4% of gross revenue, while 571 properties sat vacant.</li>
-        <li><strong>Value is concentrated:</strong> Commercial assets in Ikoyi, Victoria Island, and Lekki lead. Semi-furnished units ($1.61bn) and the 11–15km band ($1.70bn) command the strongest prices. Energy rating and room count matter little.</li>
-        <li><strong>Discounting is systemic:</strong> Every property type sold 8.3–8.9% below listing, so the loss is portfolio-wide, not isolated.</li>
-        <li><strong>Costs are heavy:</strong> About 60% of the $51.31bn is property tax, and Commercial assets are the costliest to hold.</li>
-      </ul>
+    <!-- LEFT CARD SLOT (READY FOR YOUR NEXT PROJECT) -->
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="./exec_overview.png" alt="Second Project Preview" width="100%" />
+      </p>
+      <h3>Second Project Title Here</h3>
+      <p>
+        <code>SQL</code> &nbsp; <code>Python</code> &nbsp; <code>Power BI</code>
+      </p>
+      <p>
+        Short 1–2 sentence summary of the business problem solved and the measurable impact.
+      </p>
+      <p>
+        <a href="#projects">
+          <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
+        </a>
+      </p>
     </td>
-    <td width="48%" align="center" valign="middle">
-      <img src="./sales_vs_rental.png" alt="Sales vs Rental Performance" width="100%" />
-      <br />
-      <em>Page 2: Sales vs Rental Performance &amp; Pricing Dynamics</em>
-      <br /><br />
-      <img src="./location_intel.png" alt="Location and Investment Intelligence" width="100%" />
-      <br />
-      <em>Page 3: Location &amp; Investment Intelligence</em>
+
+    <!-- RIGHT CARD: REAL ESTATE PORTFOLIO PERFORMANCE DASHBOARD -->
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="./exec_overview.png" alt="Real Estate Portfolio Performance Dashboard" width="100%" />
+      </p>
+      <h3>Real Estate Portfolio Performance Dashboard</h3>
+      <p>
+        <code>Power BI</code> &nbsp; <code>DAX</code> &nbsp; <code>Power Query</code> &nbsp; <code>Business Intelligence</code>
+      </p>
+      <p>
+        Turning a 1,200-property portfolio into clear decisions on pricing, leasing, and investment across $926.58bn in net revenue.
+      </p>
+      <p>
+        <a href="./real-estate-case-study.md">
+          <img src="https://img.shields.io/badge/-View%20Case%20Study%20%E2%86%92-2563EB?style=for-the-badge" alt="View Case Study" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
 
-<h4>4. What Changed</h4>
-<table border="0" width="100%">
-  <tr>
-    <td width="46%" align="center" valign="middle">
-      <img src="./operational_risk.png" alt="Operational Performance and Risk" width="100%" />
-      <br />
-      <em>Page 4: Operational Performance &amp; Risk</em>
-    </td>
-    <td width="54%" valign="top">
-      <p>
-        With the four pages on the table, management can now see the real facts. The <strong>Sales team</strong> could see that Commercial properties in Ikoyi, Victoria Island, and Lekki were carrying the portfolio, earning $269bn—nearly 30% of net revenue. The <strong>Leasing team</strong> could see that 571 properties were sitting empty, with Apartments hit hardest (52.5% vacancy), while rent made up under 4% of income. <strong>Finance</strong> could see that every property type was selling 8.3–8.9% below the asking price—a gap worth $87.9bn—and that running costs had climbed to $51.31bn.
-      </p>
-      <p>
-        The conversation shifted from <em>"how much did we make?"</em> to <em>"what do we do next?"</em> Invest where returns are strongest. Hold firmer on pricing, since every percentage point recovered is worth about $10bn. Put empty properties to work, starting with Apartments. And look hard at what Commercial properties cost to run.
-      </p>
-      <p>
-        <em>You can't grow what you can't see, and for the first time, the whole business could see it.</em>
-      </p>
-    </td>
-  </tr>
-</table>
 
