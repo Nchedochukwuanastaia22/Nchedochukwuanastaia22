@@ -75,26 +75,6 @@ I find the root cause, present it clearly, and recommend what to do next. I teac
 
 <hr />
 
-<!-- PROJECTS SECTION (PLACEHOLDER READY FOR STEP 3) -->
-<h3 id="projects"> Key Projects</h3>
-<p><em>Featured data analytics and automation project cards coming next...</em></p>
-
-<hr />
-
-<!-- CONTACT ME SECTION -->
-<h3 id="contact"> Contact Me</h3>
-<p>
-  Interested in collaborating on data analytics, BI dashboards, or workflow automation? Reach out directly:
-</p>
-<p>
-  <a href="https://www.linkedin.com/in/nchedochukwu-anastasia-okpaliko-658750289">
-    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28" /> Connect on LinkedIn
-  </a>
-  <br /><br />
-  <a href="mailto:nchedochukwu.anastaia22@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="28" height="28" /> Send an Email
-  </a>
-</p>
 <!-- PROJECTS SECTION -->
 <h2 id="projects">📌 Key Projects</h2>
 
@@ -139,6 +119,21 @@ I find the root cause, present it clearly, and recommend what to do next. I teac
 </table>
 
 <hr />
+
+<!-- CONTACT ME SECTION -->
+<h2 id="contact">📬 Contact Me</h2>
+<p>
+  Interested in collaborating on data analytics, BI dashboards, or workflow automation? Reach out directly:
+</p>
+<p>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28" /> Connect on LinkedIn
+  </a>
+  <br /><br />
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="28" height="28" /> Send an Email
+  </a>
+</p>
 
 <!-- CONTACT ME SECTION -->
 <h2 id="contact">📬 Contact Me</h2>
