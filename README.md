@@ -81,7 +81,7 @@
 <h2 id="projects"> Key Projects</h2>
 
 <!-- PROJECTS SECTION -->
-<h2 id="projects">📌 Key Projects</h2>
+<h2 id="projects"> Key Projects</h2>
 
 <table border="1" cellpadding="14" cellspacing="0" width="100%">
 <tr>
