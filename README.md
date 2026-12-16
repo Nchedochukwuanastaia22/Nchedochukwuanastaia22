@@ -9,7 +9,7 @@
   </a>
   &nbsp;
   <a href="./CV.pdf">
-    <img src="https://img.shields.io/badge/-CV%20%2F%20Resume-2563EB?style=for-the-badge" alt="CV / Resume" />
+    <img src="https://img.shields.io/badge/-CV%20%2F%20Resume-2563EB?style=for-the-badge" alt="CV" />
   </a>
   &nbsp;
   <a href="#contact">
