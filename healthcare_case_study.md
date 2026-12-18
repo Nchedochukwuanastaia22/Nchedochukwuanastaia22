@@ -14,7 +14,7 @@
   <video src="https://raw.githubusercontent.com/Nchedochukwuanastaia22/Nchedochukwuanastaia22/main/HealthcareWalkthrough.mp4" controls width="90%"></video>
 </p>
 
-*(If the inline video player does not load in your browser, [click here to open or download HealthcareWalkthrough.mp4]([./HealthcareWalkthrough.mp4](https://drive.google.com/file/d/1DuuLDdClxhVOuPbQnF7Wy3_aLcHXeVt5/view?usp=sharing)).)*
+*(If the inline video player does not load in your browser, [click here to open or download HealthcareWalkthrough.mp4]([https://drive.google.com/file/d/1DuuLDdClxhVOuPbQnF7Wy3_aLcHXeVt5/view?usp=sharing]).)*
 
 ---
 
